@@ -8,7 +8,7 @@
 </h6>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Branch-develop-f97583?logo=github&logoColor=white" alt="Branch: develop">
+  <img src="https://img.shields.io/badge/Branch-develop-f97583?logo=github&logoColor=white" alt="Branch: main">
   <img src="https://img.shields.io/badge/Status-In%20Development-f97583?logo=git&logoColor=white" alt="Status: In Development">
 </p>
 
