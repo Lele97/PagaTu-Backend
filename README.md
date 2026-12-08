@@ -43,7 +43,7 @@
   <img src="https://img.shields.io/github/forks/Lele97/PagaTu-Backend?style=social&label=fork" alt="Fork">
   <img src="https://img.shields.io/github/contributors/Lele97/PagaTu-Backend?style=social&label=contributors" alt="Contributors">
 </p>
----
+
 
 ## Indice
 
