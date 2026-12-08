@@ -2,13 +2,10 @@
   <img src="assets/pagaTu.svg" alt="PagaTu logo" width="140" />
 </p>
 
-<h1 align="center">PagaTu — Backend</h1>
-
-<p align="center">
+<h2 align="center">PagaTu Backend</h2>
+<h6 align="center">
   <strong>Il caffè che unisce il team.</strong><br />
-  Microservizi Spring Boot che trasformano il rituale di team «chi compra il caffè?»<br />
-  in un sistema trasparente, gamificato e completamente automatizzato.
-</p>
+</h6>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Branch-develop-f97583?logo=github&logoColor=white" alt="Branch: develop">
