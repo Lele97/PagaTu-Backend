@@ -44,8 +44,6 @@
   <img src="https://img.shields.io/github/contributors/Lele97/PagaTu-Backend?style=social&label=contributors" alt="Contributors">
 </p>
 
----
-
 ## Indice
 
 - [Cos'è PagaTu](#cosè-pagatu)
